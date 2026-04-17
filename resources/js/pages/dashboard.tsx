@@ -50,11 +50,10 @@ export default function Dashboard() {
 const sipConfig = {
   domain: '34.51.166.196',
   uri: 'sip:100@34.51.166.196',
-  password: '',   // from pjsip.conf
-  ws_servers: 'ws://34.51.166.196:8088/ws',
+  password: 'BKKbkk001200',
+  ws_servers: 'wss://34.51.166.196:9/ws',
   display_name: 'Test',
-  debug: true,
-  session_timers_refresh_method: 'invite'
+  traceSip: true
 };
 
     return (

@@ -141,3 +141,14 @@
         @apply bg-background text-foreground;
     }
 }
+/*
+.MuiBox-root.css-19kzrtu{
+    display: none!important;
+}
+    */
+.MuiTabs-root.css-orq8zk{
+    display: none!important;
+}
+.css-1en0lqf{
+    border: none;
+}
